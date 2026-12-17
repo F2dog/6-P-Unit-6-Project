@@ -47,9 +47,9 @@ void keyPressed(){
   }
 
   if(key == 'g' || key == 'G'){
-    fillR = 0;
+    fillR = 200;
     fillG = random(100,255);
-    fillB = 0;
+    fillB = 200;
   }
 }
 
